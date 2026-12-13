@@ -9,16 +9,16 @@ An end-to-end data cleaning, validation, and business intelligence project analy
 ## Dashboard Preview
 
 ### 1. Global Market Overview
-![Market Overview](Screenshot (119).png)
+![Market Overview](Screenshot%20(119).png)
 
 ### 2. Local-Currency Pricing & Property Analysis (Paris EUR)
-![Pricing Analysis](Screenshot (120).png)
+![Pricing Analysis](Screenshot%20(120).png)
 
 ### 3. Host Performance & Operations
-![Host Performance](Screenshot (121).png)
+![Host Performance](Screenshot%20(121).png)
 
 ### 4. Historical Reviews & Guest Satisfaction Scores
-![Reviews and Scores](Screenshot (122).png)
+![Reviews and Scores](Screenshot%20(122).png)
 
 ## Key Highlights
 * **Market Supply:** **48.38%** of listings are concentrated in **Paris (23.13%)**, **New York (13.23%)**, and **Sydney (12.02%)**, with **Entire Place** rentals making up **65.07%** of supply.
